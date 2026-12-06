@@ -1,0 +1,12 @@
+Loaded 2 password hashes with 2 different salts (crypt, generic crypt(3) [?/64])
+Will run 16 OpenMP threads
+Press 'q' or Ctrl-C to abort, almost any other key for status
+Password1        (alice)
+dragon           (grace)
+2g 0:00:00:00 100% 50.00g/s 475.0p/s 950.0c/s 950.0C/s password..abc123
+Use the "--show" option to display all of the cracked passwords reliably
+Session completed
+alice:Password1
+grace:dragon
+
+2 password hashes cracked, 0 left

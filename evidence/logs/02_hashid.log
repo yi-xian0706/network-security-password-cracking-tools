@@ -1,0 +1,65 @@
+[*] Sample hash: 2ac9cb7dc02b3c0083eb70898e549b63
+Analyzing '2ac9cb7dc02b3c0083eb70898e549b63'
+[+] MD2 
+[+] MD5 [Hashcat Mode: 0]
+[+] MD4 [Hashcat Mode: 900]
+[+] Double MD5 [Hashcat Mode: 2600]
+[+] LM [Hashcat Mode: 3000]
+[+] RIPEMD-128 
+[+] Haval-128 
+[+] Tiger-128 
+[+] Skein-256(128) 
+[+] Skein-512(128) 
+[+] Lotus Notes/Domino 5 [Hashcat Mode: 8600]
+[+] Skype [Hashcat Mode: 23]
+[+] Snefru-128 
+[+] NTLM [Hashcat Mode: 1000]
+[+] Domain Cached Credentials [Hashcat Mode: 1100]
+[+] Domain Cached Credentials 2 [Hashcat Mode: 2100]
+[+] DNSSEC(NSEC3) [Hashcat Mode: 8300]
+[+] RAdmin v2.x [Hashcat Mode: 9900]
+
+[*] Sample hash: 70ccd9007338d6d81dd3b6271621b9cf9a97ea00
+Analyzing '70ccd9007338d6d81dd3b6271621b9cf9a97ea00'
+[+] SHA-1 [Hashcat Mode: 100]
+[+] Double SHA-1 [Hashcat Mode: 4500]
+[+] RIPEMD-160 [Hashcat Mode: 6000]
+[+] Haval-160 
+[+] Tiger-160 
+[+] HAS-160 
+[+] LinkedIn [Hashcat Mode: 190]
+[+] Skein-256(160) 
+[+] Skein-512(160) 
+
+[*] Sample hash: 19513fdc9da4fb72a4a05eb66917548d3c90ff94d5419e1f2363eea89dfee1dd
+Analyzing '19513fdc9da4fb72a4a05eb66917548d3c90ff94d5419e1f2363eea89dfee1dd'
+[+] Snefru-256 
+[+] SHA-256 [Hashcat Mode: 1400]
+[+] RIPEMD-256 
+[+] Haval-256 
+[+] GOST R 34.11-94 [Hashcat Mode: 6900]
+[+] GOST CryptoPro S-Box 
+[+] SHA3-256 [Hashcat Mode: 5000]
+[+] Skein-256 
+[+] Skein-512(256) 
+
+[*] Sample hash: 64f12cddaa88057e06a81b54e73b949b
+Analyzing '64f12cddaa88057e06a81b54e73b949b'
+[+] MD2 
+[+] MD5 [Hashcat Mode: 0]
+[+] MD4 [Hashcat Mode: 900]
+[+] Double MD5 [Hashcat Mode: 2600]
+[+] LM [Hashcat Mode: 3000]
+[+] RIPEMD-128 
+[+] Haval-128 
+[+] Tiger-128 
+[+] Skein-256(128) 
+[+] Skein-512(128) 
+[+] Lotus Notes/Domino 5 [Hashcat Mode: 8600]
+[+] Skype [Hashcat Mode: 23]
+[+] Snefru-128 
+[+] NTLM [Hashcat Mode: 1000]
+[+] Domain Cached Credentials [Hashcat Mode: 1100]
+[+] Domain Cached Credentials 2 [Hashcat Mode: 2100]
+[+] DNSSEC(NSEC3) [Hashcat Mode: 8300]
+[+] RAdmin v2.x [Hashcat Mode: 9900]

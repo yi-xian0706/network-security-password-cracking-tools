@@ -1,0 +1,8 @@
+alice:Password1
+bob:qwerty123
+carol:admin2026
+dave:letmein!
+erin:Summer2026
+frank:4821
+grace:dragon
+heidi:Secret99
