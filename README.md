@@ -5,10 +5,10 @@
 **Group:** 12
 **Members:**
 
-| Name | Student ID |
-| --- | --- |
-| Lu Jiaxu | W20109906 |
-| Tang Yuanzhi | W20109916 |
+| Name | Student ID | GitHub Username |
+| --- | --- | --- |
+| Lu Jiaxu | W20109906 | — |
+| Tang Yuanzhi | W20109916 | yi-xian0706 |
 
 **Lecturer:** Dr Abdul Wahid
 **Academic Year:** 2026–2027
